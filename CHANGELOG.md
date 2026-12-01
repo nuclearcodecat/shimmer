@@ -1,3 +1,6 @@
+# v2.46
+ - fixed disappearing icons when sidebery not hovered (#86)
+
 # v2.45
  - fixed browser border appearing around fullscreened window (#85)
 
