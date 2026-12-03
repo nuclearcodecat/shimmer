@@ -5,6 +5,8 @@ see the [changelog](CHANGELOG.md) for a history of changes
 
 ### hi, i consider this project mostly complete. i don't plan any new features since i just don't feel like working on this and i have some BIG projects i'm focused on right now. shimmer looks great and i'm leaving it at that. feel free to request anything still, i don't promise i'll add it though. thanks for all of the nice words and stars :333
 
+## i don't want to read your ai-generated issues and pull requests
+
 ## demonstration
 <!--
 ![sidebarcollapse](https://github.com/user-attachments/assets/be8cb062-19f6-40b5-b26d-6a4fe8ceff7b)
