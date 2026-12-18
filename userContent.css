@@ -15,7 +15,7 @@
 }
 
 *:not(.tabs-menu) {
-	scrollbar-width: thin !important;
+	scrollbar-width: thin;
 }
 
 /* theme aware wall */
