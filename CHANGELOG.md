@@ -1,3 +1,6 @@
+# v2.47
+ - fixed double scrollbar on some pages
+
 # v2.46
  - fixed disappearing icons when sidebery not hovered (make sure to reinstall sidebery settings) (#86)
 
